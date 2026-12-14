@@ -1,0 +1,61 @@
+﻿image_id,q_type,question,answer,level,row_index,image_path
+CS_0007,Attribute,লাইনে দাঁড়িয়ে থাকা মাদরাসা শিক্ষার্থীদের পরা পাঞ্জাবি কোন রঙের?,সাদা,Level 2,0,/content/drive/MyDrive/Bangla_VQA/images/CS_0007.jpg
+CS_1564,Attribute,তরুণীটির পরা ওড়না কোন রঙের?,লাল,Level 2,1,/content/drive/MyDrive/Bangla_VQA/images/CS_1564.jpg
+CS_1239,Existence,হ্রদে কি কোনো ভাসমান সেতু আছে?,হ্যাঁ,Level 1,2,/content/drive/MyDrive/Bangla_VQA/images/CS_1239.jpg
+CS_0782,OCR,বোর্ডে বাংলায় কী লেখা আছে?,শুভ নববর্ষ ১৪৩৩,Level 3,3,/content/drive/MyDrive/Bangla_VQA/images/CS_0782.jpg
+CS_0866,Existence,রাস্তার পাশে কি পথচারীরা বসে আছে?,হ্যাঁ,Level 1,4,/content/drive/MyDrive/Bangla_VQA/images/CS_0866.jpg
+CS_1897,Attribute,ডালে ঝুলন্ত কামরাঙ্গাগুলো কোন রঙের?,হলুদ,Level 2,5,/content/drive/MyDrive/Bangla_VQA/images/CS_1897.jpg
+CS_1812,Attribute,নৌকাটি দেখতে কেমন?,দীর্ঘ,Level 2,6,/content/drive/MyDrive/Bangla_VQA/images/CS_1812.jpg
+CS_0051,Existence,নদীতে কি কোনো নীল রঙের বোট নোঙর করা আছে?,হ্যাঁ,Level 1,7,/content/drive/MyDrive/Bangla_VQA/images/CS_0051.jpg
+CS_0741,Reasoning,ব্যস্ত রাস্তা ও ভবনগুলো দৃশ্যপটের কোন দিকে দেখা যাচ্ছে?,পেছনে,Level 3,8,/content/drive/MyDrive/Bangla_VQA/images/CS_0741.jpg
+CS_0368,Attribute,ছবির পটভূমিতে ডানে কী আছে?,বহুতল ভবন,Level 2,9,/content/drive/MyDrive/Bangla_VQA/images/CS_0368.jpg
+CS_0065,Existence,নদী দেখা যাচ্ছে?,হ্যাঁ,Level 1,10,/content/drive/MyDrive/Bangla_VQA/images/CS_0065.jpg
+CS_1026,Reasoning,খাবারগুলো পরিবেশনের জন্য কী ব্যবহার করা হয়েছে?,প্লেট ও পাত্র,Level 3,11,/content/drive/MyDrive/Bangla_VQA/images/CS_1026.jpg
+CS_1869,Counting,থালাটিতে কয়টি নয়নতারা ফুল আছে?,১ টি,Level 1,12,/content/drive/MyDrive/Bangla_VQA/images/CS_1869.jpg
+CS_1785,OCR,লাল কাঠের কাঠামোর ওপর বাংলায় কী লেখা আছে?,চারুকলা রং উৎসব,Level 3,13,/content/drive/MyDrive/Bangla_VQA/images/CS_1785.jpg
+CS_0915,Attribute,কারিগররা কোথায় বসে মাটির পাত্র তৈরি করছে?,মাটিতে,Level 2,14,/content/drive/MyDrive/Bangla_VQA/images/CS_0915.jpg
+CS_1540,Attribute,রিকশাগুলোর পেছনে থাকা বড় গাছটির পাতা কোন রঙের?,সবুজ,Level 2,15,/content/drive/MyDrive/Bangla_VQA/images/CS_1540.jpg
+CS_1903,Existence,হাতের তালুতে কি কেটে রাখা আমড়া দেখা যাচ্ছে?,হ্যাঁ,Level 1,16,/content/drive/MyDrive/Bangla_VQA/images/CS_1903.jpg
+CS_1347,Existence,ছবির মাঝখানে কি ১ টি ধানের ক্ষেত আছে?,হ্যাঁ,Level 1,17,/content/drive/MyDrive/Bangla_VQA/images/CS_1347.jpg
+CS_0903,Attribute,ঘূর্ণায়মান চাকার ওপর কাদা মাটি দিয়ে কী তৈরি করা হচ্ছে?,মাটির পাত্র,Level 2,18,/content/drive/MyDrive/Bangla_VQA/images/CS_0903.jpg
+CS_0276,Reasoning,মাঝের ৩ জন কে পুলিশ কী করছে?,আটক,Level 3,19,/content/drive/MyDrive/Bangla_VQA/images/CS_0276.jpg
+CS_0512,Counting,মাঝখানে কয়জন ব্যক্তি বসে আছে?,২ জন,Level 1,20,/content/drive/MyDrive/Bangla_VQA/images/CS_0512.jpg
+CS_0488,Existence,ঘরের খোলা দরজার ভেতর মাটির মেঝেতে কি কোনো হাঁড়ি দেখা যাচ্ছে?,হ্যাঁ,Level 1,21,/content/drive/MyDrive/Bangla_VQA/images/CS_0488.jpg
+CS_2021,Attribute,ব্যক্তির প্যান্ট কোন রঙের?,কালো,Level 2,22,/content/drive/MyDrive/Bangla_VQA/images/CS_2021.jpg
+CS_0630,Attribute,বামদিকের ছেলের হাতে কী আছে?,১ টি কোদাল,Level 2,23,/content/drive/MyDrive/Bangla_VQA/images/CS_0630.jpg
+CS_1967,Attribute,মাঠের সামনের অংশে কী দেখা যাচ্ছে?,ঘন ঘাস,Level 2,24,/content/drive/MyDrive/Bangla_VQA/images/CS_1967.jpg
+CS_1814,Existence,ছবির পটভূমিতে কি ঘন সবুজ গাছপালা দেখা যাচ্ছে?,হ্যাঁ,Level 1,25,/content/drive/MyDrive/Bangla_VQA/images/CS_1814.jpg
+CS_0969,Counting,দৃশ্যটিতে কয়জন রিকশাচালক আছে?,১ জন,Level 1,26,/content/drive/MyDrive/Bangla_VQA/images/CS_0969.jpg
+CS_1485,Reasoning,নকশি কাঁথাটি মাটিতে বিছানো?,না,Level 3,27,/content/drive/MyDrive/Bangla_VQA/images/CS_1485.jpg
+CS_2034,Attribute,থালাটি কী আকৃতির?,গোল,Level 2,28,/content/drive/MyDrive/Bangla_VQA/images/CS_2034.jpg
+CS_0286,Attribute,নৌকাটির উপরের অংশ কোন রঙের?,গাঢ় সবুজ,Level 2,29,/content/drive/MyDrive/Bangla_VQA/images/CS_0286.jpg
+CS_1482,Attribute,শাড়িতে নকশা করতে কোন রঙের সুতো ব্যবহার করা হয়েছে?,সাদা সুতো,Level 2,30,/content/drive/MyDrive/Bangla_VQA/images/CS_1482.jpg
+CS_0327,Attribute,ছবিতে আকাশের রং কেমন?,সোনালি ও নীল,Level 2,31,/content/drive/MyDrive/Bangla_VQA/images/CS_0327.jpg
+CS_1824,Existence,পটভূমিতে কি ১ টি বিস্তীর্ণ নদী দেখা যাচ্ছে?,হ্যাঁ,Level 1,32,/content/drive/MyDrive/Bangla_VQA/images/CS_1824.jpg
+CS_0664,Existence,খাবারের তালিকায় কি বিরিয়ানি আছে?,হ্যাঁ,Level 1,33,/content/drive/MyDrive/Bangla_VQA/images/CS_0664.jpg
+CS_0883,Attribute,চুড়ি স্পর্শ করা নারীর পোশাক কোন রঙের?,গোলাপি,Level 2,34,/content/drive/MyDrive/Bangla_VQA/images/CS_0883.jpg
+CS_0176,Attribute,দৃশ্যমান ছাউনিটি কোন রঙের?,নীল,Level 2,35,/content/drive/MyDrive/Bangla_VQA/images/CS_0176.jpg
+CS_0409,Existence,নিচে কি অন্য একজনের পা ও জুতা দেখা যাচ্ছে?,হ্যাঁ,Level 1,36,/content/drive/MyDrive/Bangla_VQA/images/CS_0409.jpg
+CS_1729,Existence,ছবিতে কি দেব-দেবীর ছোট মূর্তি আছে?,হ্যাঁ,Level 1,37,/content/drive/MyDrive/Bangla_VQA/images/CS_1729.jpg
+CS_1575,Reasoning,ডানদিকের নিচু জমির চাষের জমিটি কেমন অবস্থায় আছে?,আংশিক জলমগ্ন,Level 3,38,/content/drive/MyDrive/Bangla_VQA/images/CS_1575.jpg
+CS_0501,Attribute,মঞ্চটি কোন ঘরে ভিতরে?,না,Level 2,39,/content/drive/MyDrive/Bangla_VQA/images/CS_0501.jpg
+CS_1044,Reasoning,পেঁয়াজ ও মরিচ দিয়ে কী তৈরি করা হয়েছে?,ভর্তা,Level 3,40,/content/drive/MyDrive/Bangla_VQA/images/CS_1044.jpg
+CS_1261,Reasoning,ছবিটি দিনের কোন সময়ে তোলা?,বিকাল,Level 3,41,/content/drive/MyDrive/Bangla_VQA/images/CS_1261.jpg
+CS_0376,Counting,মাঠের মাটির পথ দিয়ে কয়জন হাত ধরে হাঁটছে?,২ জন,Level 1,42,/content/drive/MyDrive/Bangla_VQA/images/CS_0376.jpg
+CS_0339,Counting,নদীতে কয়জন মাঝি আছে?,১ জন,Level 1,43,/content/drive/MyDrive/Bangla_VQA/images/CS_0339.jpg
+CS_1149,Existence,কারিগরের চারপাশে কি কাঠের তক্তা আছে?,হ্যাঁ,Level 1,44,/content/drive/MyDrive/Bangla_VQA/images/CS_1149.jpg
+CS_0467,Existence,ষাঁড়টির নাকে ও গলায় কি দড়ি আছে?,হ্যাঁ,Level 1,45,/content/drive/MyDrive/Bangla_VQA/images/CS_0467.jpg
+CS_0319,Attribute,হাঁসগুলোর মধ্যে কেমন মাথার হাঁস আছে?,কালচে মাথার,Level 2,46,/content/drive/MyDrive/Bangla_VQA/images/CS_0319.jpg
+CS_1413,Attribute,ফুলের বাইরের অংশটি কোন রঙের?,সবুজ,Level 2,47,/content/drive/MyDrive/Bangla_VQA/images/CS_1413.jpg
+CS_0202,Existence,টেবিলের ওপর কি মোবাইল আছে?,হ্যাঁ,Level 1,48,/content/drive/MyDrive/Bangla_VQA/images/CS_0202.jpg
+CS_0450,Counting,ছবিতে কয়জন মানুষ কেক কাটছে?,২ জন,Level 1,49,/content/drive/MyDrive/Bangla_VQA/images/CS_0450.jpg
+CS_1724,Existence,বাউল শিল্পীর হাতে কী আছে?,একতারা,Level 1,50,/content/drive/MyDrive/Bangla_VQA/images/CS_1724.jpg
+CS_1704,Existence,রাস্তায় হেঁটে যাওয়া ব্যক্তির মাথায় কি ঝুড়ি আছে?,হ্যাঁ,Level 1,51,/content/drive/MyDrive/Bangla_VQA/images/CS_1704.jpg
+CS_1605,Attribute,নারীটির পরা শাড়ি কোন রঙের?,সবুজ,Level 2,52,/content/drive/MyDrive/Bangla_VQA/images/CS_1605.jpg
+CS_0746,Attribute,ছবিতে দৃশ্যমান স্কুল ভবনটি কেমন?,প্রাচীন ও ঐতিহ্যবাহী,Level 2,53,/content/drive/MyDrive/Bangla_VQA/images/CS_0746.jpg
+CS_0341,Counting,ঝোপের আড়ালে কয়জন শিশু আছে?,২ টি,Level 1,54,/content/drive/MyDrive/Bangla_VQA/images/CS_0341.jpg
+CS_0333,Counting,কয়জন ব্যক্তি জলাশয়ে ঝাঁপ দিচ্ছে?,১ জন,Level 1,55,/content/drive/MyDrive/Bangla_VQA/images/CS_0333.jpg
+CS_0192,Reasoning,মানুষ দুহাত তুলে কী করছে?,মোনাজাত করছে,Level 3,56,/content/drive/MyDrive/Bangla_VQA/images/CS_0192.jpg
+CS_0558,Attribute,ঘোড়াটির গায় কোন রঙের?,বাদামি,Level 2,57,/content/drive/MyDrive/Bangla_VQA/images/CS_0558.jpg
+CS_0606,Existence,নৌকার পেছনে কি সবুজ পাহাড় দেখা যাচ্ছে?,হ্যাঁ,Level 1,58,/content/drive/MyDrive/Bangla_VQA/images/CS_0606.jpg
+CS_0759,Counting,মেঠো পথে কয়জন মানুষ হেঁটে যাচ্ছে?,২ জন,Level 1,59,/content/drive/MyDrive/Bangla_VQA/images/CS_0759.jpg

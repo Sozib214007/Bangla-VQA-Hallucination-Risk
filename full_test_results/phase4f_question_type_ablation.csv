@@ -1,0 +1,21 @@
+﻿Question_Type,Policy,Total_Samples,Answered,Abstained,Coverage,Strict_Accuracy,Strict_Evaluation_N
+Attribute,Baseline,55,55,0,1.0,0.06521739130434782,46
+Attribute,Visual Risk Only,55,24,31,0.43636363636363634,0.045454545454545456,22
+Attribute,Output Integrity Only,55,51,4,0.9272727272727272,0.07142857142857142,42
+Attribute,Combined OR,55,24,31,0.43636363636363634,0.045454545454545456,22
+Attribute,Combined AND,55,51,4,0.9272727272727272,0.07142857142857142,42
+Counting,Baseline,21,21,0,1.0,0.5263157894736842,19
+Counting,Visual Risk Only,21,16,5,0.7619047619047619,0.7142857142857143,14
+Counting,Output Integrity Only,21,21,0,1.0,0.5263157894736842,19
+Counting,Combined OR,21,16,5,0.7619047619047619,0.7142857142857143,14
+Counting,Combined AND,21,21,0,1.0,0.5263157894736842,19
+Existence,Baseline,36,36,0,1.0,0.17142857142857143,35
+Existence,Visual Risk Only,36,16,20,0.4444444444444444,0.125,16
+Existence,Output Integrity Only,36,36,0,1.0,0.17142857142857143,35
+Existence,Combined OR,36,16,20,0.4444444444444444,0.125,16
+Existence,Combined AND,36,36,0,1.0,0.17142857142857143,35
+Reasoning,Baseline,8,8,0,1.0,0.16666666666666666,6
+Reasoning,Visual Risk Only,8,3,5,0.375,0.0,2
+Reasoning,Output Integrity Only,8,6,2,0.75,0.25,4
+Reasoning,Combined OR,8,2,6,0.25,0.0,1
+Reasoning,Combined AND,8,7,1,0.875,0.2,5

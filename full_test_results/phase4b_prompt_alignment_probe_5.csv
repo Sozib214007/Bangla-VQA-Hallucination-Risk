@@ -1,0 +1,6 @@
+﻿row_index,image_id,q_type,baseline_answer,regenerated_answer,exact_match,normalized_match,similarity,mean_visual_mass
+9,CS_1745,Counting,2,2,True,True,1.0,0.06820032228198317
+10,CS_1745,Existence,না,না,True,True,1.0,0.03723638328827089
+14,CS_0634,Attribute,রসবেদ্ধ,রসবেদ্ধ,True,True,1.0,0.03771908925328818
+37,CS_1579,Reasoning,নৌকাগুলো না পানিতে।,নৌকাগুলো না পানিতে।,True,True,1.0,0.03496932516837322
+16,CS_0634,Existence,"না, না, না, না, না","না, না, না, না, না",True,True,1.0,0.018439841522067266

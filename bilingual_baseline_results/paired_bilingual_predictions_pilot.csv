@@ -1,0 +1,13 @@
+﻿image_id,q_type,question_bn,question_en,reference_bn,reference_en,answer_bn_matched_prompt,answer_en_matched_prompt,translation_review_required,bn_exact_match,bn_char_similarity,bn_token_f1,en_exact_match,en_char_similarity,en_token_f1
+CS_0117,Existence,সাইনবোর্ডের মাঝে কি ১ টি লোগো আছে?,Is there one logo in the middle of the signboard?,হ্যাঁ,Yes,বাংলাদেশ কোস্ট গার্ডের লোগো আছে।,Yes,True,0,0.0,0.0,1,1.0,1.0
+CS_0132,Attribute,বয়স্ক ব্যক্তিটির টেনে নেওয়া জাল কোন রঙের?,What color is the net that the elderly person is pulling?,কালো,Black,টেনে নেওয়া জালটি কালো রঙের।,Orange,True,0,0.21052631578947367,0.33333333333333337,0,0.18181818181818182,0.0
+CS_0996,Attribute,মেয়েটি কোথায় দাঁড়িয়ে আছে?,Where is the girl standing?,সমুদ্র সৈকতে,At the beach,মেয়েটি সমুদ্রের পাড়ে দাঁড়িয়ে আছে।,beach,True,0,0.37037037037037035,0.0,0,0.5882352941176471,0.5
+CS_0446,Attribute,তারা কেমন মেঝেতে বসে আছে?,What kind of floor are they sitting on?,পাকা,Paved floor,তারা মেঝেতে বসে আছে।,concrete,True,0,0.0,0.0,0,0.10526315789473684,0.0
+CS_0744,OCR,সাদা ফলকটিতে উপরের লাইনে কী লিখা?,What is written on the top line of the white signboard?,প্রাচীন স্থাপনা,প্রাচীন স্থাপনা,"সাদা ফলকটিতে উপরের লাইনে ""গাছের মুখে"" লিখা আছে।",গাছন স্থানা,True,0,0.20512820512820512,0.0,0,0.625,0.0
+CS_0477,Existence,জলাশয়ের মানুষেরা কী নিয়ে খেলছে?,What are the people in the water playing with?,বল,A ball,জলাশয়ের মানুষেরা কী নিয়ে খেলছে? এই ছবিতে দ,balls,True,0,0.06666666666666667,0.0,0,0.7272727272727273,0.0
+CS_1300,Existence,তাদের পেছনে কি বিভিন্ন বয়সী মানুষ ঘোরাফেরা করছে?,Are people of different ages walking around behind them?,হ্যাঁ,Yes,ঘোরাফেরা করে না।,yes,True,0,0.0,0.0,1,1.0,1.0
+CS_1776,Attribute,মেঝেতে রাখা প্লাস্টিকের টুলটি কোন রঙের?,What color is the plastic stool placed on the floor?,নীল,Blue,"স্ক্রিনশটে দেখা যাচ্ছে একটি আলোচনা কক্ষ, যেখানে",Blue,True,0,0.125,0.0,1,1.0,1.0
+CS_0881,Attribute,যুবকটি কী ধরনের শার্ট পরিধান করে আছে?,What type of shirt is the young man wearing?,ডোরাকাটা শার্ট,Striped shirt,প্রশ্নটি হল যুবকটি কী ধরনের শার্ট পরিধান করে আ,plaid,True,0,0.3333333333333333,0.1818181818181818,0,0.2222222222222222,0.0
+CS_2027,Reasoning,ছবিটি কি কোরবানি গুরুর হাটের?,Is this a cattle market for Eid al-Adha?,হ্যাঁ,Yes,এই ছবিটি কোরবানি গুরুর হাটের নয়। এটি একটি ব,yes,True,0,0.12121212121212122,0.0,1,1.0,1.0
+CS_0593,Counting,নদীতে কয়টি নৌকা ভাসছে?,How many boats are floating in the river?,২ টি,Two,নদীতে চারটি নৌকা ভাসছে।,2,True,0,0.23529411764705882,0.0,0,0.0,0.0
+CS_0393,Attribute,তোরণটি কোন রঙের মরিচ বাতি দিয়ে সাজানো হয়েছে?,What color are the decorative lights used on the arch?,লাল-সাদা,Red and white,মরিচ বাতি দিয়ে সাজানো হয়েছে।,"red, white and blue",True,0,0.09523809523809523,0.0,0,0.5806451612903226,0.8571428571428571

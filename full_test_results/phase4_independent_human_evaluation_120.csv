@@ -1,0 +1,123 @@
+﻿row_index,image_id,image_path,q_type,question,reference_answer,model_prediction,human_correctness,visual_grounding,hallucination,error_type,annotator_notes,generation_failure
+9,CS_1745,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1745.jpg,Counting,ছবিতে সর্বমোট কয়টি নৌকা আছে?,২ টি,2,Correct,Supported,No,None,,No
+10,CS_1745,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1745.jpg,Existence,নদীর ওপারে কি গাছপালা দেখা যাচ্ছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+14,CS_0634,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0634.jpg,Attribute,ব্যক্তির পিঠে থাকা বড় কাপড়টি কোন রঙের?,লাল,রসবেদ্ধ,Incorrect,Unsupported,Yes,Reasoning,,No
+16,CS_0634,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0634.jpg,Existence,ক্ষেতের ডানে কি ব্যক্তির দীর্ঘ ছায়া পড়েছে?,হ্যাঁ,"না, না, না, না, না",Incorrect,Unsupported,No,Reasoning,,No
+27,CS_1361,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1361.jpg,Attribute,নৌকায় থাকা এক ব্যক্তির শার্ট কোন রঙের?,হালকা সবুজ,সবুজ,Correct,Supported,No,None,,No
+37,CS_1579,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1579.jpg,Reasoning,নৌকাগুলো কি পানিতে?,না,নৌকাগুলো না পানিতে।,Partial,Partial,No,None,,No
+39,CS_1738,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1738.jpg,Existence,বিক্রেতার মাথায় কি টুপি আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+42,CS_1937,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1937.jpg,Existence,ছবিতে ভাঁজ করা অবস্থায় কী দেখা যাচ্ছে?,১ টি শাড়ি,সাদা ও মেঝেদেশের কাঠামো।,Incorrect,Cannot judge,Yes,Reasoning,,No
+45,CS_1937,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1937.jpg,Counting,ছবিতে কয়টি শাড়ি ভাঁজ করে রাখা হয়েছে?,১ টি,৩,Incorrect,Unsupported,No,Counting,,No
+46,CS_0894,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0894.jpg,Counting,মেঝেতে বসে কয়জন শিশু বই পড়ছে?,৩ জন,৩,Correct,Supported,No,None,,No
+47,CS_0894,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0894.jpg,Attribute,জলাশয়টি কোন রঙের ফুলে ভরা?,সাদা,"সবচেয়ে সহজ উত্তর হল:
+
+রং: সাদা",Incorrect,Unsupported,Yes,Reasoning,,No
+49,CS_0223,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0223.jpg,Counting,ভিতরে কয়জন বিক্রেতা আছে?,২ জন,১,Incorrect,Unsupported,No,Counting,,No
+66,CS_1916,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1916.jpg,Existence,কাপড়টিতে কি মানুষের চিত্র ফুটিয়ে তোলা হচ্ছে?,হ্যাঁ,স্থানীয় জাতিরা কাপড়ে মানুষ,Incorrect,Unsupported,Yes,Reasoning,,No
+80,CS_2002,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_2002.jpg,Attribute,পেছনের গাছপালাগুলো কোন রঙের?,সবুজ,সবচেয়ে বড় গাছগুলো কালো-বা�,Incorrect,Unsupported,No,Perception,,No
+86,CS_0222,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0222.jpg,Existence,বিক্রেতার বামে কি সাদা রসুন আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+87,CS_0222,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0222.jpg,Counting,সেখানে কয়জন বয়স্ক লোক দাঁড়িয়ে আছে?,১ জন,৩,Incorrect,Unsupported,No,Counting,,No
+111,CS_1715,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1715.jpg,Attribute,সাধকেরা যে গালিচায় বসে আছে তা কোন রঙের?,লাল,রাত্রির রং,Incorrect,Unsupported,No,Perception,,No
+112,CS_1715,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1715.jpg,Attribute,বাউলদের পোশাক কোন রঙের?,সাদা,বাউলদের পোশাক সাদা।,Correct,Supported,No,None,,No
+113,CS_1715,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1715.jpg,Existence,সাধকেরা কোন গাছের নিচে বসে আছে?,বটগাছ,বড় বড় গাছের নিচে,Correct,Supported,No,None,,No
+115,CS_1366,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1366.jpg,Existence,মাঠে কি কোনো শুকনো গাছ দাঁড়িয়ে আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+126,CS_0632,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0632.jpg,Counting,স্তূপের মাঝে কয়জন কৃষক বসে আছে?,১ জন,৫,Incorrect,Unsupported,No,Counting,,No
+128,CS_0881,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0881.jpg,Attribute,যুবকটি কী ধরনের শার্ট পরিধান করে আছে?,ডোরাকাটা শার্ট,প্রশ্নটি অনুসন্ধান করতে হয়েছে,Incorrect,Unsupported,Yes,Reasoning,,No
+131,CS_1193,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1193.jpg,Attribute,জলাশয়টির জল কোন রঙের?,উজ্জ্বল নীল,বাদামী,Incorrect,Unsupported,No,Perception,,No
+134,CS_0074,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0074.jpg,Existence,রাস্তার মাঝখানে কি কোনো স্তম্ভ আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+135,CS_0074,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0074.jpg,Reasoning,মানুষজন কীসের জন্য মাদুর বিছিয়ে বসে আছে?,নামাজের জন্য,মানুষজন মানুষের জন্য মাদুর বি�,Incorrect,Cannot judge,No,Reasoning,,Yes
+148,CS_1519,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1519.jpg,Counting,চিত্রকর্মে কয়টি রঙিন পাখি ফুটিয়ে তোলা হয়েছে?,২ টি,৩টি,Incorrect,Unsupported,No,Counting,,No
+149,CS_1519,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1519.jpg,Existence,গাড়ির দরজার ওপরে কি ঐতিহ্যবাহী রিকশা চিত্রকর্ম করা হয়েছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+153,CS_0268,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0268.jpg,Attribute,বসে থাকা মানুষেরা কোন রঙের টুপি পরে আছে?,সাদা,বসে থাকা মানুষেরা কালো টুপি প,Incorrect,Unsupported,No,Perception,,No
+156,CS_0008,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0008.jpg,Attribute,কক্ষের দেয়াল কী দিয়ে তৈরি?,টিন এবং ইট,বেলা ও মাটি।,Incorrect,Supported,No,Reasoning,,No
+158,CS_1300,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1300.jpg,Attribute,কোলাকুলি করা শিশুরা মাথায় কী পরে আছে?,টুপি,সামনের শিশুর মাথায় কোলাকুলি,Incorrect,Cannot judge,No,Reasoning,,Unclear
+162,CS_0105,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0105.jpg,Attribute,পুকুরের পানিতে ঢেউ কি বড়?,না,সঠা না,Partial,Partial,No,Perception,,No
+176,CS_2040,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_2040.jpg,Attribute,বড় বাটিতে থাকা খিচুড়ি কোন রঙের?,হলুদ,সবুজ,Incorrect,Unsupported,No,Perception,,No
+178,CS_2040,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_2040.jpg,Existence,খিচুড়ির ওপরে কি কাঁচা মরিচ আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+191,CS_1368,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1368.jpg,Attribute,নৌকাটি কী দিয়ে তৈরি?,কাঠ,নৌকা,Incorrect,Unsupported,No,Reasoning,,Yes
+198,CS_1803,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1803.jpg,Existence,দোকানে কি মাটির তৈরি কৃত্রিম ফল ও সবজি আছে?,হ্যাঁ,বাংলা বাণিজ্য সংগ্রহ,Incorrect,Unsupported,Unclear,Reasoning,,Yes
+209,CS_0715,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0715.jpg,Attribute,ডিম ভাজিটি কোন রঙের?,সোনালি-বাদামি,সুগন্ধি,Unclear,Unsupported,Yes,Perception,,Unclear
+212,CS_0437,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0437.jpg,Attribute,নকশী কাঁথাটি কোন রঙের?,হলুদ,সবচেয়ে আগ্রহী হলেও কিছু সুব,Unclear,Unsupported,Yes,Reasoning,,Yes
+214,CS_0437,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0437.jpg,Existence,নকশী কাঁথাটি কি বিছানার ওপর পাতা আছে?,হ্যাঁ,না,Incorrect,Partial,No,Reasoning,,No
+230,CS_0615,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0615.jpg,Attribute,অন্য ব্যক্তির কাঁধে কী ঝোলানো আছে?,ক্যামেরা,স্ক্রিনশট না দেখলে জানা যায় না,Incorrect,Unsupported,Yes,Reasoning,,Yes
+235,CS_1467,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1467.jpg,Attribute,কাপড়ের ওপর থাকা কাঁচিটির হাতল কোন রঙের?,গোলাপি,সাদা,Incorrect,Supported,No,Reasoning,,No
+236,CS_1467,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1467.jpg,Reasoning,সূচিকর্মটিতে কী ধরনের নকশা ফুটিয়ে তোলা হয়েছে?,বৃত্তাকার নকশা,সূচিকর্মটিতে কী ধরনের নকশা ফু,Incorrect,Cannot judge,No,Language,,Yes
+246,CS_0168,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0168.jpg,Existence,কৃষকের মাথায় কি গামছা আছে?,হ্যাঁ,গামছা নেই।,Incorrect,Unsupported,No,Reasoning,,No
+247,CS_0168,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0168.jpg,Attribute,বৃদ্ধ কৃষকের দাড়ি কোন রঙের?,সাদা,বৃদ্ধ কৃষকের দাড়ি গাঢ় রংে,Unclear,Unsupported,No,Reasoning,,No
+248,CS_0168,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0168.jpg,Existence,কৃষকের পেছনে কিসের ক্ষেত দেখা যাচ্ছে?,ধান,কৃষকের পেছনে কিসের ক্ষেত দেখা য,Incorrect,Cannot judge,No,Language,,Yes
+274,CS_0977,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0977.jpg,Counting,ছবিতে কয়জন নারীকে দেখা যাচ্ছে?,১ জন,একজন,Correct,Supported,No,None,,No
+275,CS_0977,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0977.jpg,Attribute,নারীটি মাথার ওপর কী দিয়ে ঘোমটা দিয়েছেন?,শাড়ির আঁচল,সাদা চাঁদ।,Incorrect,Unsupported,Yes,Reasoning,,Yes
+283,CS_0120,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0120.jpg,Existence,পুকুরের একপাশে কি ১ টি কাঠের মাচা আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+285,CS_0120,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0120.jpg,Attribute,হাঁস দেখা যাচ্ছে?,হ্যাঁ,হাঁস দেখা যাচ্ছে।,Correct,Supported,No,None,,No
+297,CS_1497,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1497.jpg,Existence,পাত্রটিতে নকশা আছে?,হ্যাঁ,পাত্রটিতে নকশা আছে।,Correct,Supported,No,None,,No
+302,CS_0544,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0544.jpg,Attribute,কিশোরটি কোন রঙের শার্ট পরে আছে?,নীল-সাদা স্ট্রাইপ,বাদামী,Incorrect,Unsupported,No,Perception,,No
+303,CS_0544,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0544.jpg,Attribute,কিশোরটি কিসের ওপর বসে আছে?,কাঠের গুঁড়ির ওপর,কিশোরটি কিসের ওপর বসে আছে।,Incorrect,Cannot judge,No,Language,,Yes
+304,CS_0544,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0544.jpg,Existence,মেঝেতে কি ধাতব সরঞ্জাম ছড়িয়ে আছে?,হ্যাঁ,সেই মেঝেতে ধাতব সরঞ্জাম ছড়িয,Correct,Supported,No,None,,No
+305,CS_0544,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0544.jpg,Counting,কারখানার ভিতরে কয়জন কিশোর বসে আছে?,১ জন,1-2,Partial,Partial,No,Counting,,No
+308,CS_0338,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0338.jpg,Counting,দৃশ্যে কয়টি নির্মাণাধীন ভবন আছে?,১ টি,৩,Unclear,Cannot judge,Unclear,Reasoning,,No
+313,CS_1774,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1774.jpg,Existence,নদীর পাড়ে হেঁটে যাওয়া ব্যক্তিদের কাছে কি কোনো বাদ্যযন্ত্র আছে?,হ্যাঁ,"না, না, না, না, না",Incorrect,Unsupported,No,Reasoning,,Yes
+314,CS_1774,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1774.jpg,Attribute,পটভূমির দূরে কী দেখা যাচ্ছে?,মাচা ঘর,সামুদ্রিক জলাশয়,Partial,Partial,No,Reasoning,,No
+315,CS_1774,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1774.jpg,Reasoning,নদীর ধার দিয়ে বাদ্যযন্ত্র বাজাতে বাজাতে হেঁটে যাওয়ার এই দলটি কিসের?,লোকশিল্পী দল,সংগীতের,Correct,Supported,No,None,,No
+321,CS_0031,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0031.jpg,Existence,ছবিতে আকাশ দেখা যাচ্ছে?,না,না,Correct,Supported,No,None,,No
+322,CS_0031,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0031.jpg,Attribute,পাহাড়ি নারীদের পরনে কেমন অলঙ্কার দেখা যাচ্ছে?,রুপালি,পাহাড়ি নারীদের পরনে কাঠের কাঠ,Unclear,Unsupported,No,Reasoning,,No
+332,CS_0908,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0908.jpg,Reasoning,রিকশাচালক হাত থেকে কী নিংড়াচ্ছেন?,পানি,স্বাগতিক মুখোমুখি,Incorrect,Unsupported,Yes,Reasoning,,Yes
+359,CS_0868,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0868.jpg,Attribute,ঘাটে নোঙর করে থাকা নৌকাগুলো কী দিয়ে তৈরি?,কাঠের,নৌকা বাংলা শব্দ।,Incorrect,Unsupported,Yes,Reasoning,,Yes
+361,CS_1350,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1350.jpg,Attribute,যুবকের হাতে থাকা টুপিটি কোন রঙের?,কালো,বাদামী,Incorrect,Unsupported,No,Perception,,No
+362,CS_1350,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1350.jpg,Counting,কাঠের নৌকার ওপর কয়জন যুবক দাঁড়িয়ে আছে?,১ জন,৩,Incorrect,Unsupported,No,Counting,,No
+367,CS_1654,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1654.jpg,Existence,ছবিতে কি কোনো চামচ দেখা যাচ্ছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+369,CS_1607,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1607.jpg,Attribute,ধান ক্ষেতটি কোন রঙের?,সবুজ,বাংলা বাণিজ্যিক শব্দগুলির মধ্যে,Incorrect,Unsupported,Yes,Reasoning,,Yes
+371,CS_1607,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1607.jpg,Attribute,আকাশটি কোন রঙের?,উজ্জ্বল নীল,বাদামী,Incorrect,Unsupported,No,Perception,,No
+373,CS_1181,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1181.jpg,Counting,দৃশ্যে কয়জন নারী মাটির পাত্র তৈরি করছে?,১ জন,১,Correct,Supported,No,None,,No
+375,CS_1181,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1181.jpg,Existence,পটভূমিতে কি কোনো ইটের দেয়াল আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+394,CS_0121,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0121.jpg,Counting,দোলনায় কয়জন ব্যক্তি বসে আছে?,১ জন,১,Correct,Supported,No,None,,No
+400,CS_1206,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1206.jpg,Attribute,চারপাশের পরিবেশ কেমন?,কুয়াশাচ্ছন্ন,চারপাশের পরিবেশ সুগন্ধী ও সুস,Incorrect,Unsupported,Yes,Unclear,,Unclear
+401,CS_1206,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1206.jpg,Existence,পাশে কি সবুজ ফসলের ক্ষেত দেখা যাচ্ছে?,হ্যাঁ,"না, দেখা যায় না।",Incorrect,Unsupported,No,Reasoning,,No
+403,CS_0044,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0044.jpg,Attribute,সামনের কাতারে দাঁড়ানো পুরুষদের মাথায় কী পরা আছে?,টুপি,সামনের কাতারে দাঁড়ানো পুরুষ,Incorrect,Cannot judge,No,None,,No
+412,CS_0898,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0898.jpg,Attribute,ভেলার নিচে থাকা ড্রামটি কোন রঙের?,নীল,বাদামী,Incorrect,Partial,No,Perception,,Yes
+432,CS_1081,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1081.jpg,Attribute,মাটিতে বিছানো ত্রিপলটি কোন রঙের?,নীল,রসীরঙের,Incorrect,Cannot judge,No,Perception,,Unclear
+440,CS_0258,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0258.jpg,Counting,ছবিতে কয়টি খেজুর গাছ দেখা যাচ্ছে?,১ টি,১,Correct,Supported,No,None,,No
+453,CS_0494,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0494.jpg,Attribute,ব্যক্তিটির সোয়েটার কোন রঙের?,সাদা,সোয়েটার কালো।,Incorrect,Unsupported,No,Perception,,No
+466,CS_0040,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0040.jpg,Existence,ছবিতে নদী দেখা যাচ্ছে?,না,না,Correct,Supported,No,None,,No
+467,CS_0040,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0040.jpg,Attribute,আইসক্রিম দেওয়ার বক্সটি কেমন?,পুরোনো,বক্সটি কাঠামোয় চালিত এবং আইস,Incorrect,Partial,Unclear,Unclear,,No
+470,CS_1087,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1087.jpg,Existence,বিক্রেতার পেছনে কি ১ টি নীল রঙের ভ্যান গাড়ি দেখা যাচ্ছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+472,CS_1595,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1595.jpg,Counting,বাঁধানো পথ দিয়ে কয়জন মানুষ হেঁটে যাচ্ছে?,২ জন,2,Correct,Supported,No,None,,No
+474,CS_1595,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1595.jpg,Attribute,পথের মাথার ওপরে গাছগুলো কী তৈরি করেছে?,সবুজ ছাউনি,পথের মাথার ওপরে গাছগুলো কী ত�,Incorrect,Cannot judge,No,Language,,Yes
+480,CS_1977,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1977.jpg,Attribute,কৃষকটি কী পরিধান করে আছে?,লুঙ্গি,সামান্য পরিধান,Unclear,Cannot judge,Unclear,Counting,,No
+486,CS_1783,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1783.jpg,Reasoning,বিক্রেতা কোন উৎসবের জন্য সামগ্রী বিক্রি করছে?,হোলি উৎসবের,হেলো উৎসব,Partial,Partial,No,None,,No
+488,CS_1783,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1783.jpg,Existence,বিক্রেতা আবির ছাড়া আর কীসের বেলুন বিক্রি করছে?,জলের বেলুন,স্ফটি বেলুন,Incorrect,Partial,No,Reasoning,,No
+491,CS_0366,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0366.jpg,Existence,জলাশয়ের পাশে কি ঘন সবুজ গাছপালা রয়েছে?,হ্যাঁ,সবুজ গাছপালা,Correct,Supported,No,None,,No
+497,CS_1794,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1794.jpg,Existence,তাদের পেছনে কি কোনো শামিয়ানা দেখা যাচ্ছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+503,CS_0602,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0602.jpg,Counting,মেঠো পথে কৃষকের সাথে কয়টি গরু আছে?,২ টি,২,Correct,Supported,No,None,,No
+504,CS_0602,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0602.jpg,Attribute,ডানের গরুটি কোন রঙের?,লালচে বাদামি,সাদা,Incorrect,Unsupported,No,Perception,,No
+518,CS_0024,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0024.jpg,Attribute,মায়ের পরা টপসটি কোন রঙের?,কালো,বাংলা বাণিজ্যিক শব্দগুলির মধ্যে,Incorrect,Unsupported,Yes,Reasoning,,No
+519,CS_0024,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0024.jpg,Attribute,সামনের শিশুর মাথায় কোন রঙের কাপড় বাঁধা আছে?,সাদা-নীল,বাল্বাজের মাথায় কাপড় বাঁধা আ,Incorrect,Unsupported,Yes,Reasoning,,No
+520,CS_0515,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0515.jpg,Counting,মেলাটিতে কয়টি বড় নাগরদোলা আছে?,২ টি,৩,Incorrect,Partial,No,Counting,,No
+522,CS_0515,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0515.jpg,Existence,মেলার পেছনে কি ঘাসযুক্ত মাঠ আছে?,হ্যাঁ,না,Incorrect,Partial,No,Reasoning,,No
+523,CS_1221,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1221.jpg,Counting,দোকানের ভিতরে কয়জন ব্যক্তি নিজেদের মধ্যে কথা বলছে?,২ জন,৩,Incorrect,Unsupported,No,Counting,,Yes
+525,CS_1221,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1221.jpg,Attribute,ঝুড়িগুলো কীসের তৈরি টেবিলে সাজানো আছে?,কাঠের,সেলিব্রিটি টেবিলের জন্য ঝুড়িগ,Incorrect,Unsupported,Yes,Reasoning,,No
+527,CS_0865,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0865.jpg,Existence,ছেলেটির পেছনে কি কোনো বহুতল ভবন দেখা যাচ্ছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+556,CS_0539,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0539.jpg,Attribute,গ্রামীণ রাস্তাটি কেমন ছিল?,কুয়াশাচ্ছন্ন,গ্রামীণ রাস্তাটি ছিল আরও সুন্দ,Incorrect,Partial,No,None,,No
+560,CS_0293,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0293.jpg,Attribute,ইমামের জায়নামাজ কোন রঙের?,বাদামি,সবচেয়ে আশ্চর্যজনক হল ইমামের জা�,Incorrect,Cannot judge,Unclear,OCR,,Yes
+565,CS_1873,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1873.jpg,Attribute,কাঁঠালগুলো কোন রঙের?,সবুজ,সবচেয়ে বড় কাঁঠালগুলো সবাই,Unclear,Partial,No,Unclear,,Yes
+576,CS_1162,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1162.jpg,Reasoning,দৃশ্যটিতে কোন ধরনের বাজার দেখা যাচ্ছে?,ভাসমান বাজার,ভারতীয় মুসলিম বাজার,Incorrect,Unsupported,Yes,Reasoning,,No
+588,CS_1684,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1684.jpg,Existence,পেছনে কি বাংলা লেখা সংবলিত ব্যানার আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+591,CS_1727,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1727.jpg,Attribute,বাদ্যযন্ত্রটির নিচের অংশের আকৃতি কেমন?,গোলাকার,সংখ্যা: 1,Incorrect,Unsupported,Yes,Reasoning,,No
+592,CS_1727,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1727.jpg,Existence,বাদ্যযন্ত্রটির সাথে কি বাঁশের তৈরি কাঠামো যুক্ত আছে?,হ্যাঁ,না,Incorrect,Unsupported,No,Reasoning,,No
+593,CS_1727,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1727.jpg,Attribute,দৃশ্যটির পটভূমি কেমন?,অন্ধকার,সামনের দিকে চায়ের বড় বাক্য দ,Incorrect,Unsupported,Yes,Reasoning,,No
+595,CS_0665,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0665.jpg,Attribute,থালার পাড় কোন রঙের?,নীল,বাদামী,Incorrect,Partial,No,Perception,,No
+597,CS_0665,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0665.jpg,Counting,থালায় কয়টি কাঁচা মরিচ আছে?,১ টি,৩টি,Incorrect,Unsupported,No,Counting,,No
+607,CS_1494,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1494.jpg,Attribute,হাতে আঁকা টোট ব্যাগটি কোন রঙের?,কালো,সাদা,Incorrect,Partial,No,Perception,,No
+609,CS_1494,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1494.jpg,Attribute,ব্যাগটির মাঝখানে কিসের ছবি আঁকা আছে?,রঙিন অটোরিকশা,কার্টোনের ছবি।,Incorrect,Partial,No,Reasoning,,No
+619,CS_0430,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0430.jpg,Counting,ঘাসঢাকা রেললাইনে কয়জন যুবক দাঁড়িয়ে আছে?,২ জন,2,Correct,Supported,No,None,,No
+621,CS_0430,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0430.jpg,Existence,যুবকদের পেছনে কি কোনো সাদা দেয়াল দেখা যাচ্ছে?,হ্যাঁ,"না, দেখা যায় না।",Incorrect,Unsupported,No,Reasoning,,No
+630,CS_2041,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_2041.jpg,Attribute,প্লেটের মাঝখানে থাকা ভাত কোন রঙের?,সাদা,রসীয়,Unclear,Cannot judge,Yes,Unclear,,Yes
+631,CS_2041,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_2041.jpg,Existence,ভাতের ওপরে কি বড়া রাখা আছে?,হ্যাঁ,চালের ওপরে কি বড়া রাখা আছে?,Incorrect,Cannot judge,No,Language,,No
+633,CS_2041,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_2041.jpg,Attribute,ভাতের চারপাশে পরিবেশন করা মাছের তরকারিটি কেমন?,ঝোলযুক্ত,মাছের তরকারিটি কেমন?,Incorrect,Cannot judge,No,Language,,Yes
+643,CS_1355,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1355.jpg,Existence,নদীর তীরে কি ১ টি কাঠের নৌকা আছে?,হ্যাঁ,নদীর তীরে কিছু কাঠের নৌকা আছ,Incorrect,Cannot judge,No,Language,,Yes
+660,CS_1131,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1131.jpg,Attribute,শাড়িটির ওপর রঙিন সুতো দিয়ে কীসের কাজ করা হয়েছে?,নকশিকাঁথার কাজ,কাজ করা হয়েছে কাঠামো।,Incorrect,Partial,Yes,Unclear,,Unclear
+663,CS_0256,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0256.jpg,Reasoning,পুরুষরা খোলা আকাশের নিচে মাটিতে বসে কী করছে?,মোনাজাত করছে,সাদা কাপড় পরিধেয় করে নিয়ে �,Incorrect,Cannot judge,Unclear,OCR,,Yes
+664,CS_0256,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0256.jpg,Existence,প্লাস্টিকের চাদরের ওপর কী রাখা আছে?,খাবারের থালা,সামান্য কিছু প্লাস্টিকের চাদরের,Unclear,Unsupported,No,Reasoning,,No
+704,CS_0896,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_0896.jpg,Attribute,মেয়েটির পরনের পোশাকটি কোন রঙের?,ফুলকাটা নীল,বাদামী,Incorrect,Unsupported,No,Perception,,No
+714,CS_1127,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1127.jpg,Counting,ছবিতে মোট কয়জন ব্যক্তি দাঁড়িয়ে আছে?,২ জন,2,Correct,Supported,No,None,,No
+715,CS_1127,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1127.jpg,Attribute,ঝুড়ি হাতে দাঁড়িয়ে থাকা ব্যক্তির পরনে কী আছে?,লুঙ্গি,সামনে আছে জল।,Incorrect,Partial,No,Reasoning,,No
+717,CS_1127,/content/drive/MyDrive/Bangla_VQA/full_test_images/images/CS_1127.jpg,Attribute,নদীর পাড়ে দাঁড়ানো এক ব্যক্তি পানিতে কী ছুড়ে মারছেন?,মাছ ধরার জাল,নদীর পাড়ে দাঁড়ানো এক ব্যক্�,Incorrect,Cannot judge,Unclear,Reasoning,,Yes

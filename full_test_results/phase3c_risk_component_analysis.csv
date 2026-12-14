@@ -1,0 +1,6 @@
+﻿Group,Samples,evidence_risk_score_mean,token_density_risk_mean,visual_attention_deficit_risk_mean,blank_answer_invariance_risk_mean
+Incorrect - Low Risk,40,0.4859375,0.453125,0.54375,0.403125
+Incorrect - High Risk,20,0.771875,0.575,0.83125,0.85
+Correct - High Risk,5,0.75,0.575,0.775,0.875
+Hallucination Yes - Low Risk,9,0.5625,0.4166666666666667,0.7361111111111112,0.3611111111111111
+Hallucination Yes - High Risk,4,0.75,0.875,0.75,0.625

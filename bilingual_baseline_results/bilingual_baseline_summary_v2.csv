@@ -1,0 +1,3 @@
+﻿question_language,sample_count_non_ocr,exact_match,character_similarity,whitespace_token_f1,note
+Bangla,11,0.0,0.10389610389610389,0.0,OCR excluded; metrics require human semantic review
+English,11,0.36363636363636365,0.5936477811806683,0.4696969696969697,OCR excluded; metrics require human semantic review

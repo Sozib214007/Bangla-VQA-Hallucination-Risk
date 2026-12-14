@@ -1,0 +1,6 @@
+﻿q_type,samples,mismatches,possible_question_echo,replacement_char
+Attribute,328,316,41,28
+Counting,118,58,1,0
+Existence,206,184,24,11
+OCR,18,16,2,2
+Reasoning,48,47,10,8

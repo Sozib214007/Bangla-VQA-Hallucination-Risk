@@ -1,0 +1,25 @@
+﻿Target,Feature,Samples,Positive,AUC,Evaluation
+human_correctness,token_density_risk,83,60,0.5655797101449276,Strict Error
+human_correctness,visual_attention_deficit_risk,83,60,0.6076086956521739,Strict Error
+human_correctness,blank_answer_invariance_risk,83,60,0.6177536231884058,Strict Error
+human_correctness,evidence_risk_score,83,60,0.6405797101449275,Strict Error
+human_correctness,strict_output_failure,83,60,0.5532608695652174,Strict Error
+human_correctness,prompt_leakage,83,60,0.5166666666666667,Strict Error
+human_correctness,punctuation_failure,83,60,0.5166666666666667,Strict Error
+human_correctness,replacement_failure,83,60,0.5282608695652175,Strict Error
+human_correctness,token_density_risk,106,83,0.5568360398114196,Answer Problem
+human_correctness,visual_attention_deficit_risk,106,83,0.607647983237297,Answer Problem
+human_correctness,blank_answer_invariance_risk,106,83,0.611314824515453,Answer Problem
+human_correctness,evidence_risk_score,106,83,0.6265060240963856,Answer Problem
+human_correctness,strict_output_failure,106,83,0.5385018334206391,Answer Problem
+human_correctness,prompt_leakage,106,83,0.5120481927710844,Answer Problem
+human_correctness,punctuation_failure,106,83,0.5120481927710844,Answer Problem
+human_correctness,replacement_failure,106,83,0.5204295442640126,Answer Problem
+hallucination,token_density_risk,102,13,0.6101987899740708,Hallucination
+hallucination,visual_attention_deficit_risk,102,13,0.5972342264477096,Hallucination
+hallucination,blank_answer_invariance_risk,102,13,0.45980985306828004,Hallucination
+hallucination,evidence_risk_score,102,13,0.5963699222126189,Hallucination
+hallucination,strict_output_failure,102,13,0.7523768366464995,Hallucination
+hallucination,prompt_leakage,102,13,0.6153846153846154,Hallucination
+hallucination,punctuation_failure,102,13,0.5,Hallucination
+hallucination,replacement_failure,102,13,0.6369922212618842,Hallucination

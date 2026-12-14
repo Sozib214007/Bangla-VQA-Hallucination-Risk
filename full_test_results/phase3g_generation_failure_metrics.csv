@@ -1,0 +1,2 @@
+﻿Evaluation,Samples,TP,FP,TN,FN,Accuracy,Precision,Recall,F1,Specificity,Balanced_Accuracy,ROC_AUC
+Generation Failure Detection,34,14,2,11,7,0.7352941176470589,0.875,0.6666666666666666,0.7567567567567568,0.8461538461538461,0.7564102564102564,

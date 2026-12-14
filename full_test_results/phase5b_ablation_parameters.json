@@ -1,0 +1,50 @@
+{
+  "calibration_samples": 60,
+  "calibration_unique_images": 60,
+  "holdout_samples": 120,
+  "holdout_unique_images": 77,
+  "threshold_quantile": 0.75,
+  "threshold_source": "60 validation samples only",
+  "configurations": {
+    "Full Model": {
+      "weights": {
+        "token": 0.25,
+        "visual": 0.5,
+        "blank": 0.25
+      },
+      "validation_threshold": 0.6625000000000001,
+      "validation_score_mean": 0.5154861111111111,
+      "validation_score_std": 0.19070794931488702
+    },
+    "Without Token": {
+      "weights": {
+        "token": 0.0,
+        "visual": 0.6666666666666666,
+        "blank": 0.3333333333333333
+      },
+      "validation_threshold": 0.6958333333333333,
+      "validation_score_mean": 0.5032407407407405,
+      "validation_score_std": 0.24784125859274442
+    },
+    "Without Visual": {
+      "weights": {
+        "token": 0.5,
+        "visual": 0.0,
+        "blank": 0.5
+      },
+      "validation_threshold": 0.675,
+      "validation_score_mean": 0.5393055555555557,
+      "validation_score_std": 0.1932846937808802
+    },
+    "Without Blank": {
+      "weights": {
+        "token": 0.3333333333333333,
+        "visual": 0.6666666666666666,
+        "blank": 0.0
+      },
+      "validation_threshold": 0.6569444444444444,
+      "validation_score_mean": 0.5118518518518519,
+      "validation_score_std": 0.20487995726563368
+    }
+  }
+}

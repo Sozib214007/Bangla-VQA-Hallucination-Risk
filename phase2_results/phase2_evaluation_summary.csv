@@ -1,0 +1,5 @@
+﻿metric,baseline,proposed
+Strict exact match,0.0,0.0
+Character similarity,0.11589875361805185,0.11589875361805185
+Whitespace token F1,0.0,0.0
+Mean visual attention,0.056280321952695035,0.056500771741170984

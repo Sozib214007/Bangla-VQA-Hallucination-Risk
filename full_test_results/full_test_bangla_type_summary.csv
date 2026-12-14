@@ -1,0 +1,6 @@
+﻿q_type,samples,correct,accuracy
+Attribute,328,12,3.66
+Counting,118,60,50.85
+Existence,206,22,10.68
+OCR,18,2,11.11
+Reasoning,48,1,2.08

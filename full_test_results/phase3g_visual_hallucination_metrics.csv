@@ -1,0 +1,2 @@
+﻿Evaluation,Samples,TP,FP,TN,FN,Accuracy,Precision,Recall,F1,Specificity,Balanced_Accuracy,ROC_AUC
+Revised Visual Hallucination Detection,21,2,6,6,7,0.38095238095238093,0.25,0.2222222222222222,0.23529411764705882,0.5,0.3611111111111111,0.42592592592592593

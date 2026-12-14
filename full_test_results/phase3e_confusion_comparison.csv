@@ -1,0 +1,13 @@
+﻿Evaluation,Strategy,TN,FP,FN,TP
+Strict Error Detection,Existing Risk Score,18,5,40,20
+Strict Error Detection,Output Integrity Only,22,1,51,9
+Strict Error Detection,Combined OR,17,6,36,24
+Strict Error Detection,Combined AND,23,0,55,5
+Answer Problem Detection,Existing Risk Score,18,5,58,25
+Answer Problem Detection,Output Integrity Only,22,1,73,10
+Answer Problem Detection,Combined OR,17,6,54,29
+Answer Problem Detection,Combined AND,23,0,77,6
+Hallucination Detection,Existing Risk Score,67,22,9,4
+Hallucination Detection,Output Integrity Only,86,3,6,7
+Hallucination Detection,Combined OR,65,24,3,10
+Hallucination Detection,Combined AND,88,1,12,1

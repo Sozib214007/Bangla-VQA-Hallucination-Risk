@@ -1,0 +1,123 @@
+﻿row_index,image_id,q_type,model_prediction
+9,CS_1745,Counting,2
+10,CS_1745,Existence,না
+14,CS_0634,Attribute,রসবেদ্ধ
+16,CS_0634,Existence,"না, না, না, না, না"
+27,CS_1361,Attribute,সবুজ
+37,CS_1579,Reasoning,নৌকাগুলো না পানিতে।
+39,CS_1738,Existence,না
+42,CS_1937,Existence,সাদা ও মেঝেদেশের কাঠামো।
+45,CS_1937,Counting,৩
+46,CS_0894,Counting,৩
+47,CS_0894,Attribute,"সবচেয়ে সহজ উত্তর হল:
+
+রং: সাদা"
+49,CS_0223,Counting,১
+66,CS_1916,Existence,স্থানীয় জাতিরা কাপড়ে মানুষ
+80,CS_2002,Attribute,সবচেয়ে বড় গাছগুলো কালো-বা�
+86,CS_0222,Existence,না
+87,CS_0222,Counting,৩
+111,CS_1715,Attribute,রাত্রির রং
+112,CS_1715,Attribute,বাউলদের পোশাক সাদা।
+113,CS_1715,Existence,বড় বড় গাছের নিচে
+115,CS_1366,Existence,না
+126,CS_0632,Counting,৫
+128,CS_0881,Attribute,প্রশ্নটি অনুসন্ধান করতে হয়েছে
+131,CS_1193,Attribute,বাদামী
+134,CS_0074,Existence,না
+135,CS_0074,Reasoning,মানুষজন মানুষের জন্য মাদুর বি�
+148,CS_1519,Counting,৩টি
+149,CS_1519,Existence,না
+153,CS_0268,Attribute,বসে থাকা মানুষেরা কালো টুপি প
+156,CS_0008,Attribute,বেলা ও মাটি।
+158,CS_1300,Attribute,সামনের শিশুর মাথায় কোলাকুলি
+162,CS_0105,Attribute,সঠা না
+176,CS_2040,Attribute,সবুজ
+178,CS_2040,Existence,না
+191,CS_1368,Attribute,নৌকা
+198,CS_1803,Existence,বাংলা বাণিজ্য সংগ্রহ
+209,CS_0715,Attribute,সুগন্ধি
+212,CS_0437,Attribute,সবচেয়ে আগ্রহী হলেও কিছু সুব
+214,CS_0437,Existence,না
+230,CS_0615,Attribute,স্ক্রিনশট না দেখলে জানা যায় না
+235,CS_1467,Attribute,সাদা
+236,CS_1467,Reasoning,সূচিকর্মটিতে কী ধরনের নকশা ফু
+246,CS_0168,Existence,গামছা নেই।
+247,CS_0168,Attribute,বৃদ্ধ কৃষকের দাড়ি গাঢ় রংে
+248,CS_0168,Existence,কৃষকের পেছনে কিসের ক্ষেত দেখা য
+274,CS_0977,Counting,একজন
+275,CS_0977,Attribute,সাদা চাঁদ।
+283,CS_0120,Existence,না
+285,CS_0120,Attribute,হাঁস দেখা যাচ্ছে।
+297,CS_1497,Existence,পাত্রটিতে নকশা আছে।
+302,CS_0544,Attribute,বাদামী
+303,CS_0544,Attribute,কিশোরটি কিসের ওপর বসে আছে।
+304,CS_0544,Existence,সেই মেঝেতে ধাতব সরঞ্জাম ছড়িয
+305,CS_0544,Counting,1-2
+308,CS_0338,Counting,৩
+313,CS_1774,Existence,"না, না, না, না, না"
+314,CS_1774,Attribute,সামুদ্রিক জলাশয়
+315,CS_1774,Reasoning,সংগীতের
+321,CS_0031,Existence,না
+322,CS_0031,Attribute,পাহাড়ি নারীদের পরনে কাঠের কাঠ
+332,CS_0908,Reasoning,স্বাগতিক মুখোমুখি
+359,CS_0868,Attribute,নৌকা বাংলা শব্দ।
+361,CS_1350,Attribute,বাদামী
+362,CS_1350,Counting,৩
+367,CS_1654,Existence,না
+369,CS_1607,Attribute,বাংলা বাণিজ্যিক শব্দগুলির মধ্যে
+371,CS_1607,Attribute,বাদামী
+373,CS_1181,Counting,১
+375,CS_1181,Existence,না
+394,CS_0121,Counting,১
+400,CS_1206,Attribute,চারপাশের পরিবেশ সুগন্ধী ও সুস
+401,CS_1206,Existence,"না, দেখা যায় না।"
+403,CS_0044,Attribute,সামনের কাতারে দাঁড়ানো পুরুষ
+412,CS_0898,Attribute,বাদামী
+432,CS_1081,Attribute,রসীরঙের
+440,CS_0258,Counting,১
+453,CS_0494,Attribute,সোয়েটার কালো।
+466,CS_0040,Existence,না
+467,CS_0040,Attribute,বক্সটি কাঠামোয় চালিত এবং আইস
+470,CS_1087,Existence,না
+472,CS_1595,Counting,2
+474,CS_1595,Attribute,পথের মাথার ওপরে গাছগুলো কী ত�
+480,CS_1977,Attribute,সামান্য পরিধান
+486,CS_1783,Reasoning,হেলো উৎসব
+488,CS_1783,Existence,স্ফটি বেলুন
+491,CS_0366,Existence,সবুজ গাছপালা
+497,CS_1794,Existence,না
+503,CS_0602,Counting,২
+504,CS_0602,Attribute,সাদা
+518,CS_0024,Attribute,বাংলা বাণিজ্যিক শব্দগুলির মধ্যে
+519,CS_0024,Attribute,বাল্বাজের মাথায় কাপড় বাঁধা আ
+520,CS_0515,Counting,৩
+522,CS_0515,Existence,না
+523,CS_1221,Counting,৩
+525,CS_1221,Attribute,সেলিব্রিটি টেবিলের জন্য ঝুড়িগ
+527,CS_0865,Existence,না
+556,CS_0539,Attribute,গ্রামীণ রাস্তাটি ছিল আরও সুন্দ
+560,CS_0293,Attribute,সবচেয়ে আশ্চর্যজনক হল ইমামের জা�
+565,CS_1873,Attribute,সবচেয়ে বড় কাঁঠালগুলো সবাই
+576,CS_1162,Reasoning,ভারতীয় মুসলিম বাজার
+588,CS_1684,Existence,না
+591,CS_1727,Attribute,সংখ্যা: 1
+592,CS_1727,Existence,না
+593,CS_1727,Attribute,সামনের দিকে চায়ের বড় বাক্য দ
+595,CS_0665,Attribute,বাদামী
+597,CS_0665,Counting,৩টি
+607,CS_1494,Attribute,সাদা
+609,CS_1494,Attribute,কার্টোনের ছবি।
+619,CS_0430,Counting,2
+621,CS_0430,Existence,"না, দেখা যায় না।"
+630,CS_2041,Attribute,রসীয়
+631,CS_2041,Existence,চালের ওপরে কি বড়া রাখা আছে?
+633,CS_2041,Attribute,মাছের তরকারিটি কেমন?
+643,CS_1355,Existence,নদীর তীরে কিছু কাঠের নৌকা আছ
+660,CS_1131,Attribute,কাজ করা হয়েছে কাঠামো।
+663,CS_0256,Reasoning,সাদা কাপড় পরিধেয় করে নিয়ে �
+664,CS_0256,Existence,সামান্য কিছু প্লাস্টিকের চাদরের
+704,CS_0896,Attribute,বাদামী
+714,CS_1127,Counting,2
+715,CS_1127,Attribute,সামনে আছে জল।
+717,CS_1127,Attribute,নদীর পাড়ে দাঁড়ানো এক ব্যক্�

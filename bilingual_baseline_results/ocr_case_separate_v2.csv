@@ -1,0 +1,2 @@
+﻿image_id,q_type,question_bn,question_en,reference_bn,reference_en,answer_bn,answer_en,translation_review_required,bn_exact_match,bn_character_similarity,bn_token_f1,en_exact_match,en_character_similarity,en_token_f1
+CS_0744,OCR,সাদা ফলকটিতে উপরের লাইনে কী লিখা?,What is written on the top line of the white signboard?,প্রাচীন স্থাপনা,প্রাচীন স্থাপনা,গাছের মুখে,গাঁটিন স্থানা,True,0,0.26666666666666666,0.0,0,0.625,0.0

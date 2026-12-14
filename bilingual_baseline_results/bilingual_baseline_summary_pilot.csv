@@ -1,0 +1,3 @@
+﻿question_language,sample_count,exact_match,character_similarity,whitespace_token_f1
+Bangla,12,0.0,0.14689743544877706,0.04292929292929293
+English,12,0.3333333333333333,0.5858713953846532,0.4464285714285714
